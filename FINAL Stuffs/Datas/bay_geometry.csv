@@ -1,0 +1,41 @@
+bay_id,depot_id,zone,adjacent_bays,turnout_time_seconds,shunt_cost,distance_to_mainline,is_ibl_bay,efficiency_rating
+A01,DEPOT_01,SERVICE,"[""A02""]",73,10,159,False,high
+A02,DEPOT_01,SERVICE,"[""A01"", ""A03""]",109,14,137,False,high
+A03,DEPOT_01,SERVICE,"[""A02"", ""A04""]",60,7,170,False,high
+A04,DEPOT_01,SERVICE,"[""A03"", ""A05""]",68,9,238,False,high
+A05,DEPOT_01,SERVICE,"[""A04"", ""A06""]",111,6,144,False,high
+A06,DEPOT_01,SERVICE,"[""A05"", ""A07""]",102,7,106,False,high
+A07,DEPOT_01,SERVICE,"[""A06"", ""A08""]",60,8,191,False,high
+A08,DEPOT_01,SERVICE,"[""A07"", ""A09""]",97,5,182,False,high
+A09,DEPOT_01,SERVICE,"[""A08"", ""A10""]",71,5,167,False,high
+A10,DEPOT_01,SERVICE,"[""A09"", ""A11""]",68,11,289,False,high
+A11,DEPOT_01,SERVICE,"[""A10"", ""A12""]",187,16,458,False,low
+A12,DEPOT_01,SERVICE,"[""A11"", ""A13""]",180,20,629,False,low
+A13,DEPOT_01,SERVICE,"[""A12"", ""A14""]",185,16,703,False,low
+A14,DEPOT_01,SERVICE,"[""A13"", ""A15""]",177,18,657,False,medium
+A15,DEPOT_01,SERVICE,"[""A14"", ""A16""]",198,25,422,False,low
+A16,DEPOT_01,SERVICE,"[""A15"", ""A17""]",186,22,554,False,low
+A17,DEPOT_01,SERVICE,"[""A16"", ""A18""]",202,15,415,False,low
+A18,DEPOT_01,SERVICE,"[""A17"", ""A19""]",181,21,605,False,low
+A19,DEPOT_01,SERVICE,"[""A18"", ""A20""]",207,22,455,False,low
+A20,DEPOT_01,SERVICE,"[""A19"", ""IBL_01""]",211,16,627,False,low
+IBL_01,DEPOT_01,IBL,"[""A20"", ""IBL_02""]",295,0,341,True,low
+IBL_02,DEPOT_01,IBL,"[""IBL_01"", ""IBL_03""]",221,0,375,True,low
+IBL_03,DEPOT_01,IBL,"[""IBL_02"", ""IBL_04""]",188,0,364,True,low
+IBL_04,DEPOT_01,IBL,"[""IBL_03"", ""IBL_05""]",215,0,599,True,low
+IBL_05,DEPOT_01,IBL,"[""IBL_04"", ""B01""]",250,0,466,True,low
+B01,DEPOT_01,STANDBY,"[""IBL_05"", ""B02""]",138,14,471,False,medium
+B02,DEPOT_01,STANDBY,"[""B01"", ""B03""]",148,19,458,False,medium
+B03,DEPOT_01,STANDBY,"[""B02"", ""B04""]",145,11,250,False,medium
+B04,DEPOT_01,STANDBY,"[""B03"", ""B05""]",173,13,482,False,medium
+B05,DEPOT_01,STANDBY,"[""B04"", ""B06""]",145,13,431,False,medium
+B06,DEPOT_01,STANDBY,"[""B05"", ""B07""]",142,17,373,False,medium
+B07,DEPOT_01,STANDBY,"[""B06"", ""B08""]",141,11,412,False,medium
+B08,DEPOT_01,STANDBY,"[""B07"", ""B09""]",130,15,418,False,medium
+B09,DEPOT_01,STANDBY,"[""B08"", ""B10""]",175,15,330,False,medium
+B10,DEPOT_01,STANDBY,"[""B09"", ""B11""]",109,11,442,False,high
+B11,DEPOT_01,STANDBY,"[""B10"", ""B12""]",101,11,243,False,high
+B12,DEPOT_01,STANDBY,"[""B11"", ""B13""]",145,15,249,False,medium
+B13,DEPOT_01,STANDBY,"[""B12"", ""B14""]",106,10,484,False,high
+B14,DEPOT_01,STANDBY,"[""B13"", ""B15""]",165,18,487,False,medium
+B15,DEPOT_01,STANDBY,"[""B14""]",132,16,262,False,medium
